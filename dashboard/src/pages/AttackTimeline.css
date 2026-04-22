@@ -1,0 +1,89 @@
+.attack-timeline {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.attack-timeline h1 {
+  color: #00d4aa;
+  margin-bottom: 10px;
+}
+
+.timeline-description {
+  color: #cccccc;
+  margin-bottom: 40px;
+  font-size: 16px;
+}
+
+.timeline-container {
+  position: relative;
+}
+
+.timeline-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 30px;
+  position: relative;
+}
+
+.timeline-marker {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: #2d2d2d;
+  border: 3px solid #404040;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 20px;
+  flex-shrink: 0;
+}
+
+.timeline-item.detection .timeline-marker {
+  border-color: #ff6b35;
+}
+
+.timeline-item.deception .timeline-marker {
+  border-color: #00d4aa;
+}
+
+.timeline-item.interaction .timeline-marker {
+  border-color: #ffd23f;
+}
+
+.timeline-item.outcome .timeline-marker {
+  border-color: #4ade80;
+}
+
+.timeline-icon {
+  font-size: 20px;
+}
+
+.timeline-content {
+  flex: 1;
+  background-color: #2d2d2d;
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px solid #404040;
+}
+
+.timeline-time {
+  color: #00d4aa;
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.timeline-description {
+  color: #ffffff;
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+.timeline-connector {
+  position: absolute;
+  left: 25px;
+  top: 50px;
+  width: 2px;
+  height: 30px;
+  background-color: #404040;
+}

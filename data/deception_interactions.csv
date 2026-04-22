@@ -1,0 +1,501 @@
+interaction_id,timestamp,source_ip,deception_asset,command,success,duration_seconds
+DEC-00000,2026-04-10T08:00:00,192.168.0.208,fake_share,cat /etc/passwd,True,14
+DEC-00001,2026-04-10T08:01:00,192.168.1.223,fake_share,ls,True,124
+DEC-00002,2026-04-10T08:02:00,192.168.2.170,ssh_honeypot,ls,True,442
+DEC-00003,2026-04-10T08:03:00,192.168.3.224,fake_share,sudo su,False,272
+DEC-00004,2026-04-10T08:04:00,192.168.2.80,ssh_honeypot,sudo su,True,184
+DEC-00005,2026-04-10T08:05:00,192.168.0.181,ssh_honeypot,net user,True,9
+DEC-00006,2026-04-10T08:06:00,192.168.2.213,ssh_honeypot,sudo su,True,573
+DEC-00007,2026-04-10T08:07:00,192.168.3.196,ssh_honeypot,ls,False,341
+DEC-00008,2026-04-10T08:08:00,192.168.2.113,ssh_honeypot,dir,True,514
+DEC-00009,2026-04-10T08:09:00,192.168.4.251,fake_share,cat /etc/passwd,True,295
+DEC-00010,2026-04-10T08:10:00,192.168.4.96,fake_share,cat /etc/passwd,True,421
+DEC-00011,2026-04-10T08:11:00,192.168.2.186,fake_share,sudo su,True,567
+DEC-00012,2026-04-10T08:12:00,192.168.0.135,fake_share,dir,False,30
+DEC-00013,2026-04-10T08:13:00,192.168.2.32,ssh_honeypot,dir,False,517
+DEC-00014,2026-04-10T08:14:00,192.168.1.102,ssh_honeypot,net user,False,405
+DEC-00015,2026-04-10T08:15:00,192.168.4.137,ssh_honeypot,sudo su,False,497
+DEC-00016,2026-04-10T08:16:00,192.168.3.167,fake_db,sudo su,True,426
+DEC-00017,2026-04-10T08:17:00,192.168.5.219,ssh_honeypot,dir,False,571
+DEC-00018,2026-04-10T08:18:00,192.168.2.37,fake_db,dir,True,26
+DEC-00019,2026-04-10T08:19:00,192.168.5.207,fake_db,dir,False,159
+DEC-00020,2026-04-10T08:20:00,192.168.2.145,ssh_honeypot,cat /etc/passwd,True,441
+DEC-00021,2026-04-10T08:21:00,192.168.3.180,fake_share,sudo su,False,243
+DEC-00022,2026-04-10T08:22:00,192.168.0.231,fake_share,dir,True,548
+DEC-00023,2026-04-10T08:23:00,192.168.2.98,fake_db,cat /etc/passwd,False,492
+DEC-00024,2026-04-10T08:24:00,192.168.2.1,fake_db,ls,False,258
+DEC-00025,2026-04-10T08:25:00,192.168.0.190,ssh_honeypot,dir,True,98
+DEC-00026,2026-04-10T08:26:00,192.168.4.94,ssh_honeypot,net user,True,563
+DEC-00027,2026-04-10T08:27:00,192.168.5.217,fake_share,ls,True,98
+DEC-00028,2026-04-10T08:28:00,192.168.2.239,fake_db,sudo su,False,129
+DEC-00029,2026-04-10T08:29:00,192.168.2.113,fake_share,ls,True,580
+DEC-00030,2026-04-10T08:30:00,192.168.5.211,fake_share,sudo su,True,596
+DEC-00031,2026-04-10T08:31:00,192.168.4.153,ssh_honeypot,cat /etc/passwd,False,24
+DEC-00032,2026-04-10T08:32:00,192.168.2.138,fake_db,net user,True,230
+DEC-00033,2026-04-10T08:33:00,192.168.5.229,fake_share,net user,True,155
+DEC-00034,2026-04-10T08:34:00,192.168.1.70,fake_share,cat /etc/passwd,False,149
+DEC-00035,2026-04-10T08:35:00,192.168.4.210,ssh_honeypot,ls,False,62
+DEC-00036,2026-04-10T08:36:00,192.168.5.179,fake_share,dir,False,53
+DEC-00037,2026-04-10T08:37:00,192.168.2.19,ssh_honeypot,sudo su,True,509
+DEC-00038,2026-04-10T08:38:00,192.168.5.181,ssh_honeypot,sudo su,False,293
+DEC-00039,2026-04-10T08:39:00,192.168.2.73,ssh_honeypot,dir,False,453
+DEC-00040,2026-04-10T08:40:00,192.168.0.36,fake_share,net user,True,430
+DEC-00041,2026-04-10T08:41:00,192.168.5.9,fake_db,dir,True,215
+DEC-00042,2026-04-10T08:42:00,192.168.0.205,fake_db,dir,True,36
+DEC-00043,2026-04-10T08:43:00,192.168.3.151,ssh_honeypot,sudo su,True,561
+DEC-00044,2026-04-10T08:44:00,192.168.1.239,fake_share,net user,True,164
+DEC-00045,2026-04-10T08:45:00,192.168.4.133,fake_db,cat /etc/passwd,True,116
+DEC-00046,2026-04-10T08:46:00,192.168.1.223,ssh_honeypot,ls,True,460
+DEC-00047,2026-04-10T08:47:00,192.168.3.78,ssh_honeypot,cat /etc/passwd,True,443
+DEC-00048,2026-04-10T08:48:00,192.168.2.83,ssh_honeypot,net user,False,66
+DEC-00049,2026-04-10T08:49:00,192.168.2.43,fake_db,net user,False,419
+DEC-00050,2026-04-10T08:50:00,192.168.0.87,fake_db,cat /etc/passwd,False,159
+DEC-00051,2026-04-10T08:51:00,192.168.0.184,fake_db,net user,True,417
+DEC-00052,2026-04-10T08:52:00,192.168.2.31,fake_db,cat /etc/passwd,True,135
+DEC-00053,2026-04-10T08:53:00,192.168.5.74,fake_share,dir,False,253
+DEC-00054,2026-04-10T08:54:00,192.168.1.229,fake_share,sudo su,True,132
+DEC-00055,2026-04-10T08:55:00,192.168.3.134,fake_db,ls,False,167
+DEC-00056,2026-04-10T08:56:00,192.168.0.236,fake_share,ls,True,570
+DEC-00057,2026-04-10T08:57:00,192.168.3.172,fake_db,net user,False,121
+DEC-00058,2026-04-10T08:58:00,192.168.1.58,fake_db,dir,False,157
+DEC-00059,2026-04-10T08:59:00,192.168.2.142,fake_db,net user,True,413
+DEC-00060,2026-04-10T09:00:00,192.168.5.53,fake_db,ls,True,389
+DEC-00061,2026-04-10T09:01:00,192.168.5.152,fake_db,ls,True,197
+DEC-00062,2026-04-10T09:02:00,192.168.2.128,fake_db,net user,False,447
+DEC-00063,2026-04-10T09:03:00,192.168.3.252,ssh_honeypot,sudo su,False,333
+DEC-00064,2026-04-10T09:04:00,192.168.0.96,ssh_honeypot,dir,False,253
+DEC-00065,2026-04-10T09:05:00,192.168.3.167,fake_share,ls,False,228
+DEC-00066,2026-04-10T09:06:00,192.168.5.202,fake_db,sudo su,False,96
+DEC-00067,2026-04-10T09:07:00,192.168.3.227,ssh_honeypot,sudo su,False,184
+DEC-00068,2026-04-10T09:08:00,192.168.1.93,ssh_honeypot,dir,True,179
+DEC-00069,2026-04-10T09:09:00,192.168.1.103,ssh_honeypot,ls,False,472
+DEC-00070,2026-04-10T09:10:00,192.168.2.188,fake_db,cat /etc/passwd,False,232
+DEC-00071,2026-04-10T09:11:00,192.168.0.63,fake_db,net user,False,437
+DEC-00072,2026-04-10T09:12:00,192.168.3.157,ssh_honeypot,dir,True,522
+DEC-00073,2026-04-10T09:13:00,192.168.2.39,fake_share,sudo su,True,222
+DEC-00074,2026-04-10T09:14:00,192.168.2.20,fake_db,net user,True,66
+DEC-00075,2026-04-10T09:15:00,192.168.2.112,ssh_honeypot,dir,False,159
+DEC-00076,2026-04-10T09:16:00,192.168.0.211,fake_share,cat /etc/passwd,False,550
+DEC-00077,2026-04-10T09:17:00,192.168.0.198,ssh_honeypot,sudo su,False,104
+DEC-00078,2026-04-10T09:18:00,192.168.2.210,ssh_honeypot,sudo su,False,156
+DEC-00079,2026-04-10T09:19:00,192.168.4.41,fake_db,cat /etc/passwd,False,452
+DEC-00080,2026-04-10T09:20:00,192.168.0.81,fake_share,dir,True,102
+DEC-00081,2026-04-10T09:21:00,192.168.2.2,fake_share,cat /etc/passwd,False,496
+DEC-00082,2026-04-10T09:22:00,192.168.5.111,ssh_honeypot,cat /etc/passwd,False,43
+DEC-00083,2026-04-10T09:23:00,192.168.4.181,fake_share,cat /etc/passwd,True,128
+DEC-00084,2026-04-10T09:24:00,192.168.3.8,fake_db,sudo su,True,597
+DEC-00085,2026-04-10T09:25:00,192.168.0.106,ssh_honeypot,sudo su,True,5
+DEC-00086,2026-04-10T09:26:00,192.168.0.122,ssh_honeypot,net user,True,383
+DEC-00087,2026-04-10T09:27:00,192.168.4.162,fake_share,dir,False,339
+DEC-00088,2026-04-10T09:28:00,192.168.3.167,fake_share,cat /etc/passwd,False,345
+DEC-00089,2026-04-10T09:29:00,192.168.1.151,fake_share,cat /etc/passwd,False,568
+DEC-00090,2026-04-10T09:30:00,192.168.3.183,fake_db,sudo su,True,426
+DEC-00091,2026-04-10T09:31:00,192.168.0.218,ssh_honeypot,dir,False,201
+DEC-00092,2026-04-10T09:32:00,192.168.5.141,fake_db,ls,True,18
+DEC-00093,2026-04-10T09:33:00,192.168.5.116,fake_db,dir,False,221
+DEC-00094,2026-04-10T09:34:00,192.168.1.184,fake_share,sudo su,False,344
+DEC-00095,2026-04-10T09:35:00,192.168.3.162,ssh_honeypot,net user,False,231
+DEC-00096,2026-04-10T09:36:00,192.168.3.104,fake_db,cat /etc/passwd,True,98
+DEC-00097,2026-04-10T09:37:00,192.168.2.46,ssh_honeypot,cat /etc/passwd,True,72
+DEC-00098,2026-04-10T09:38:00,192.168.0.110,fake_db,dir,True,519
+DEC-00099,2026-04-10T09:39:00,192.168.1.151,fake_db,ls,True,246
+DEC-00100,2026-04-10T09:40:00,192.168.1.175,ssh_honeypot,net user,False,378
+DEC-00101,2026-04-10T09:41:00,192.168.2.104,fake_db,cat /etc/passwd,True,109
+DEC-00102,2026-04-10T09:42:00,192.168.5.101,fake_db,sudo su,True,12
+DEC-00103,2026-04-10T09:43:00,192.168.2.198,ssh_honeypot,net user,True,19
+DEC-00104,2026-04-10T09:44:00,192.168.0.194,fake_db,dir,False,301
+DEC-00105,2026-04-10T09:45:00,192.168.2.212,ssh_honeypot,cat /etc/passwd,True,596
+DEC-00106,2026-04-10T09:46:00,192.168.5.109,fake_share,sudo su,True,546
+DEC-00107,2026-04-10T09:47:00,192.168.3.183,fake_db,dir,True,445
+DEC-00108,2026-04-10T09:48:00,192.168.5.61,fake_share,sudo su,False,81
+DEC-00109,2026-04-10T09:49:00,192.168.1.72,fake_db,sudo su,False,517
+DEC-00110,2026-04-10T09:50:00,192.168.2.144,ssh_honeypot,sudo su,False,429
+DEC-00111,2026-04-10T09:51:00,192.168.1.149,fake_db,net user,False,445
+DEC-00112,2026-04-10T09:52:00,192.168.2.186,ssh_honeypot,sudo su,True,199
+DEC-00113,2026-04-10T09:53:00,192.168.1.62,fake_db,ls,True,191
+DEC-00114,2026-04-10T09:54:00,192.168.5.47,ssh_honeypot,cat /etc/passwd,True,131
+DEC-00115,2026-04-10T09:55:00,192.168.4.132,fake_share,net user,True,526
+DEC-00116,2026-04-10T09:56:00,192.168.0.118,fake_share,dir,True,354
+DEC-00117,2026-04-10T09:57:00,192.168.3.224,ssh_honeypot,net user,False,442
+DEC-00118,2026-04-10T09:58:00,192.168.5.29,fake_share,cat /etc/passwd,True,345
+DEC-00119,2026-04-10T09:59:00,192.168.0.116,fake_db,cat /etc/passwd,True,18
+DEC-00120,2026-04-10T10:00:00,192.168.5.8,fake_db,net user,False,103
+DEC-00121,2026-04-10T10:01:00,192.168.0.154,fake_share,sudo su,False,321
+DEC-00122,2026-04-10T10:02:00,192.168.2.88,fake_db,net user,False,592
+DEC-00123,2026-04-10T10:03:00,192.168.0.227,ssh_honeypot,sudo su,False,227
+DEC-00124,2026-04-10T10:04:00,192.168.2.146,fake_db,dir,True,499
+DEC-00125,2026-04-10T10:05:00,192.168.4.3,ssh_honeypot,net user,False,484
+DEC-00126,2026-04-10T10:06:00,192.168.4.159,fake_db,cat /etc/passwd,False,592
+DEC-00127,2026-04-10T10:07:00,192.168.3.244,fake_db,dir,False,2
+DEC-00128,2026-04-10T10:08:00,192.168.3.233,ssh_honeypot,dir,True,288
+DEC-00129,2026-04-10T10:09:00,192.168.5.234,fake_share,net user,True,62
+DEC-00130,2026-04-10T10:10:00,192.168.2.105,fake_share,net user,True,375
+DEC-00131,2026-04-10T10:11:00,192.168.0.193,fake_share,dir,False,434
+DEC-00132,2026-04-10T10:12:00,192.168.5.12,ssh_honeypot,net user,False,346
+DEC-00133,2026-04-10T10:13:00,192.168.5.159,ssh_honeypot,net user,False,126
+DEC-00134,2026-04-10T10:14:00,192.168.2.114,fake_db,sudo su,True,243
+DEC-00135,2026-04-10T10:15:00,192.168.3.63,fake_share,sudo su,True,547
+DEC-00136,2026-04-10T10:16:00,192.168.2.5,fake_share,net user,True,134
+DEC-00137,2026-04-10T10:17:00,192.168.2.101,fake_db,dir,False,310
+DEC-00138,2026-04-10T10:18:00,192.168.0.234,fake_share,net user,True,441
+DEC-00139,2026-04-10T10:19:00,192.168.1.52,fake_share,dir,True,80
+DEC-00140,2026-04-10T10:20:00,192.168.4.84,ssh_honeypot,dir,False,569
+DEC-00141,2026-04-10T10:21:00,192.168.0.141,fake_db,net user,False,514
+DEC-00142,2026-04-10T10:22:00,192.168.3.246,ssh_honeypot,net user,False,196
+DEC-00143,2026-04-10T10:23:00,192.168.5.60,fake_db,net user,False,551
+DEC-00144,2026-04-10T10:24:00,192.168.0.193,fake_share,ls,True,154
+DEC-00145,2026-04-10T10:25:00,192.168.0.193,fake_db,ls,True,71
+DEC-00146,2026-04-10T10:26:00,192.168.5.163,fake_db,cat /etc/passwd,True,502
+DEC-00147,2026-04-10T10:27:00,192.168.4.83,fake_share,sudo su,True,576
+DEC-00148,2026-04-10T10:28:00,192.168.4.50,ssh_honeypot,dir,True,43
+DEC-00149,2026-04-10T10:29:00,192.168.2.240,ssh_honeypot,ls,True,146
+DEC-00150,2026-04-10T10:30:00,192.168.2.48,ssh_honeypot,sudo su,False,212
+DEC-00151,2026-04-10T10:31:00,192.168.0.228,fake_share,cat /etc/passwd,False,398
+DEC-00152,2026-04-10T10:32:00,192.168.0.154,ssh_honeypot,net user,True,315
+DEC-00153,2026-04-10T10:33:00,192.168.4.207,fake_db,net user,False,212
+DEC-00154,2026-04-10T10:34:00,192.168.0.108,fake_db,net user,True,540
+DEC-00155,2026-04-10T10:35:00,192.168.1.165,fake_share,cat /etc/passwd,False,467
+DEC-00156,2026-04-10T10:36:00,192.168.0.23,fake_share,ls,False,118
+DEC-00157,2026-04-10T10:37:00,192.168.0.36,ssh_honeypot,ls,False,401
+DEC-00158,2026-04-10T10:38:00,192.168.5.193,fake_db,sudo su,False,69
+DEC-00159,2026-04-10T10:39:00,192.168.2.217,ssh_honeypot,dir,False,406
+DEC-00160,2026-04-10T10:40:00,192.168.3.65,fake_share,net user,False,590
+DEC-00161,2026-04-10T10:41:00,192.168.5.91,ssh_honeypot,net user,True,452
+DEC-00162,2026-04-10T10:42:00,192.168.5.77,ssh_honeypot,sudo su,True,413
+DEC-00163,2026-04-10T10:43:00,192.168.0.26,fake_share,net user,True,141
+DEC-00164,2026-04-10T10:44:00,192.168.4.222,ssh_honeypot,cat /etc/passwd,False,344
+DEC-00165,2026-04-10T10:45:00,192.168.5.185,fake_db,cat /etc/passwd,True,150
+DEC-00166,2026-04-10T10:46:00,192.168.3.158,ssh_honeypot,net user,True,562
+DEC-00167,2026-04-10T10:47:00,192.168.1.160,ssh_honeypot,net user,False,322
+DEC-00168,2026-04-10T10:48:00,192.168.0.224,fake_db,net user,True,35
+DEC-00169,2026-04-10T10:49:00,192.168.0.193,fake_share,cat /etc/passwd,True,425
+DEC-00170,2026-04-10T10:50:00,192.168.2.14,fake_share,cat /etc/passwd,True,83
+DEC-00171,2026-04-10T10:51:00,192.168.1.134,ssh_honeypot,dir,True,277
+DEC-00172,2026-04-10T10:52:00,192.168.3.6,fake_db,cat /etc/passwd,False,276
+DEC-00173,2026-04-10T10:53:00,192.168.1.11,fake_share,ls,False,596
+DEC-00174,2026-04-10T10:54:00,192.168.1.29,fake_db,cat /etc/passwd,True,108
+DEC-00175,2026-04-10T10:55:00,192.168.1.17,fake_db,cat /etc/passwd,True,187
+DEC-00176,2026-04-10T10:56:00,192.168.0.180,fake_db,cat /etc/passwd,True,335
+DEC-00177,2026-04-10T10:57:00,192.168.0.56,fake_db,cat /etc/passwd,False,404
+DEC-00178,2026-04-10T10:58:00,192.168.0.6,ssh_honeypot,ls,False,163
+DEC-00179,2026-04-10T10:59:00,192.168.5.111,fake_share,net user,False,365
+DEC-00180,2026-04-10T11:00:00,192.168.2.56,fake_db,net user,False,560
+DEC-00181,2026-04-10T11:01:00,192.168.2.160,fake_db,cat /etc/passwd,False,299
+DEC-00182,2026-04-10T11:02:00,192.168.2.242,fake_share,ls,False,174
+DEC-00183,2026-04-10T11:03:00,192.168.2.229,fake_share,ls,False,571
+DEC-00184,2026-04-10T11:04:00,192.168.2.234,fake_db,cat /etc/passwd,False,573
+DEC-00185,2026-04-10T11:05:00,192.168.0.95,ssh_honeypot,cat /etc/passwd,False,94
+DEC-00186,2026-04-10T11:06:00,192.168.5.253,fake_db,sudo su,True,251
+DEC-00187,2026-04-10T11:07:00,192.168.5.227,fake_db,dir,True,494
+DEC-00188,2026-04-10T11:08:00,192.168.3.36,ssh_honeypot,net user,False,363
+DEC-00189,2026-04-10T11:09:00,192.168.2.162,fake_db,cat /etc/passwd,True,117
+DEC-00190,2026-04-10T11:10:00,192.168.0.128,fake_share,sudo su,False,505
+DEC-00191,2026-04-10T11:11:00,192.168.3.240,fake_db,cat /etc/passwd,False,544
+DEC-00192,2026-04-10T11:12:00,192.168.0.230,fake_share,ls,False,275
+DEC-00193,2026-04-10T11:13:00,192.168.1.250,ssh_honeypot,net user,True,155
+DEC-00194,2026-04-10T11:14:00,192.168.4.189,fake_db,dir,True,213
+DEC-00195,2026-04-10T11:15:00,192.168.3.18,fake_db,ls,True,438
+DEC-00196,2026-04-10T11:16:00,192.168.3.201,fake_db,ls,False,342
+DEC-00197,2026-04-10T11:17:00,192.168.3.92,fake_share,cat /etc/passwd,True,174
+DEC-00198,2026-04-10T11:18:00,192.168.4.5,fake_db,dir,False,96
+DEC-00199,2026-04-10T11:19:00,192.168.2.125,ssh_honeypot,net user,True,593
+DEC-00200,2026-04-10T11:20:00,192.168.1.19,fake_share,cat /etc/passwd,False,361
+DEC-00201,2026-04-10T11:21:00,192.168.5.18,fake_share,cat /etc/passwd,True,525
+DEC-00202,2026-04-10T11:22:00,192.168.5.185,fake_share,ls,False,215
+DEC-00203,2026-04-10T11:23:00,192.168.3.201,ssh_honeypot,sudo su,True,165
+DEC-00204,2026-04-10T11:24:00,192.168.3.75,fake_db,sudo su,True,108
+DEC-00205,2026-04-10T11:25:00,192.168.5.78,fake_share,sudo su,True,60
+DEC-00206,2026-04-10T11:26:00,192.168.0.25,fake_share,cat /etc/passwd,True,432
+DEC-00207,2026-04-10T11:27:00,192.168.4.196,fake_share,net user,True,461
+DEC-00208,2026-04-10T11:28:00,192.168.5.92,fake_share,sudo su,True,88
+DEC-00209,2026-04-10T11:29:00,192.168.2.205,fake_db,sudo su,False,482
+DEC-00210,2026-04-10T11:30:00,192.168.5.84,fake_share,sudo su,True,598
+DEC-00211,2026-04-10T11:31:00,192.168.3.118,ssh_honeypot,cat /etc/passwd,False,287
+DEC-00212,2026-04-10T11:32:00,192.168.4.190,fake_db,dir,False,52
+DEC-00213,2026-04-10T11:33:00,192.168.3.92,fake_db,dir,True,316
+DEC-00214,2026-04-10T11:34:00,192.168.0.228,fake_db,dir,False,210
+DEC-00215,2026-04-10T11:35:00,192.168.5.70,fake_db,sudo su,True,188
+DEC-00216,2026-04-10T11:36:00,192.168.1.168,ssh_honeypot,cat /etc/passwd,True,21
+DEC-00217,2026-04-10T11:37:00,192.168.2.196,fake_share,ls,False,237
+DEC-00218,2026-04-10T11:38:00,192.168.4.227,fake_share,dir,False,75
+DEC-00219,2026-04-10T11:39:00,192.168.5.111,fake_db,dir,False,89
+DEC-00220,2026-04-10T11:40:00,192.168.5.240,ssh_honeypot,sudo su,True,51
+DEC-00221,2026-04-10T11:41:00,192.168.2.178,ssh_honeypot,net user,False,435
+DEC-00222,2026-04-10T11:42:00,192.168.4.87,fake_share,ls,False,326
+DEC-00223,2026-04-10T11:43:00,192.168.4.239,fake_db,dir,False,189
+DEC-00224,2026-04-10T11:44:00,192.168.0.28,fake_share,sudo su,False,394
+DEC-00225,2026-04-10T11:45:00,192.168.3.65,ssh_honeypot,cat /etc/passwd,False,557
+DEC-00226,2026-04-10T11:46:00,192.168.4.128,fake_share,sudo su,True,410
+DEC-00227,2026-04-10T11:47:00,192.168.2.190,fake_share,cat /etc/passwd,False,303
+DEC-00228,2026-04-10T11:48:00,192.168.4.224,fake_db,cat /etc/passwd,True,88
+DEC-00229,2026-04-10T11:49:00,192.168.0.139,ssh_honeypot,sudo su,True,275
+DEC-00230,2026-04-10T11:50:00,192.168.0.78,ssh_honeypot,cat /etc/passwd,True,317
+DEC-00231,2026-04-10T11:51:00,192.168.4.245,fake_db,cat /etc/passwd,True,196
+DEC-00232,2026-04-10T11:52:00,192.168.1.70,ssh_honeypot,sudo su,True,184
+DEC-00233,2026-04-10T11:53:00,192.168.1.97,ssh_honeypot,sudo su,False,247
+DEC-00234,2026-04-10T11:54:00,192.168.5.239,fake_db,sudo su,True,211
+DEC-00235,2026-04-10T11:55:00,192.168.4.237,fake_db,sudo su,False,308
+DEC-00236,2026-04-10T11:56:00,192.168.2.44,fake_share,net user,True,280
+DEC-00237,2026-04-10T11:57:00,192.168.2.61,ssh_honeypot,cat /etc/passwd,False,168
+DEC-00238,2026-04-10T11:58:00,192.168.1.176,fake_share,sudo su,False,413
+DEC-00239,2026-04-10T11:59:00,192.168.3.59,fake_db,cat /etc/passwd,False,325
+DEC-00240,2026-04-10T12:00:00,192.168.4.35,fake_share,net user,True,120
+DEC-00241,2026-04-10T12:01:00,192.168.5.237,fake_db,ls,False,230
+DEC-00242,2026-04-10T12:02:00,192.168.5.158,fake_db,cat /etc/passwd,False,194
+DEC-00243,2026-04-10T12:03:00,192.168.4.44,fake_db,cat /etc/passwd,False,196
+DEC-00244,2026-04-10T12:04:00,192.168.0.11,ssh_honeypot,dir,False,28
+DEC-00245,2026-04-10T12:05:00,192.168.5.227,fake_db,net user,True,491
+DEC-00246,2026-04-10T12:06:00,192.168.1.213,fake_db,sudo su,False,184
+DEC-00247,2026-04-10T12:07:00,192.168.5.74,ssh_honeypot,net user,False,207
+DEC-00248,2026-04-10T12:08:00,192.168.5.58,fake_db,cat /etc/passwd,False,219
+DEC-00249,2026-04-10T12:09:00,192.168.4.122,fake_db,net user,False,398
+DEC-00250,2026-04-10T12:10:00,192.168.4.109,fake_db,sudo su,False,512
+DEC-00251,2026-04-10T12:11:00,192.168.1.188,ssh_honeypot,ls,True,474
+DEC-00252,2026-04-10T12:12:00,192.168.1.85,fake_db,net user,True,435
+DEC-00253,2026-04-10T12:13:00,192.168.3.140,fake_db,net user,True,31
+DEC-00254,2026-04-10T12:14:00,192.168.2.87,fake_share,net user,False,192
+DEC-00255,2026-04-10T12:15:00,192.168.1.77,fake_share,sudo su,False,539
+DEC-00256,2026-04-10T12:16:00,192.168.3.250,fake_db,ls,True,394
+DEC-00257,2026-04-10T12:17:00,192.168.2.223,fake_db,dir,False,248
+DEC-00258,2026-04-10T12:18:00,192.168.1.30,ssh_honeypot,ls,False,315
+DEC-00259,2026-04-10T12:19:00,192.168.5.37,fake_share,net user,True,597
+DEC-00260,2026-04-10T12:20:00,192.168.4.12,fake_share,sudo su,True,551
+DEC-00261,2026-04-10T12:21:00,192.168.0.203,fake_db,dir,False,6
+DEC-00262,2026-04-10T12:22:00,192.168.3.31,fake_share,dir,False,320
+DEC-00263,2026-04-10T12:23:00,192.168.0.75,fake_db,net user,True,320
+DEC-00264,2026-04-10T12:24:00,192.168.3.110,fake_share,dir,False,278
+DEC-00265,2026-04-10T12:25:00,192.168.5.223,fake_db,dir,False,62
+DEC-00266,2026-04-10T12:26:00,192.168.2.76,ssh_honeypot,net user,True,594
+DEC-00267,2026-04-10T12:27:00,192.168.3.215,fake_share,cat /etc/passwd,True,311
+DEC-00268,2026-04-10T12:28:00,192.168.1.94,fake_share,dir,False,434
+DEC-00269,2026-04-10T12:29:00,192.168.3.127,fake_db,dir,False,315
+DEC-00270,2026-04-10T12:30:00,192.168.2.224,fake_share,ls,False,2
+DEC-00271,2026-04-10T12:31:00,192.168.4.188,ssh_honeypot,cat /etc/passwd,True,497
+DEC-00272,2026-04-10T12:32:00,192.168.1.74,fake_share,net user,True,69
+DEC-00273,2026-04-10T12:33:00,192.168.3.33,fake_db,net user,False,129
+DEC-00274,2026-04-10T12:34:00,192.168.1.180,fake_db,dir,True,469
+DEC-00275,2026-04-10T12:35:00,192.168.5.6,ssh_honeypot,net user,False,83
+DEC-00276,2026-04-10T12:36:00,192.168.5.160,fake_share,net user,True,349
+DEC-00277,2026-04-10T12:37:00,192.168.4.22,fake_db,cat /etc/passwd,False,377
+DEC-00278,2026-04-10T12:38:00,192.168.0.40,fake_share,net user,False,456
+DEC-00279,2026-04-10T12:39:00,192.168.4.250,fake_db,dir,True,341
+DEC-00280,2026-04-10T12:40:00,192.168.3.84,fake_share,cat /etc/passwd,False,170
+DEC-00281,2026-04-10T12:41:00,192.168.2.166,fake_db,dir,True,446
+DEC-00282,2026-04-10T12:42:00,192.168.0.94,fake_db,ls,True,47
+DEC-00283,2026-04-10T12:43:00,192.168.4.222,fake_db,sudo su,True,395
+DEC-00284,2026-04-10T12:44:00,192.168.4.120,fake_share,sudo su,True,186
+DEC-00285,2026-04-10T12:45:00,192.168.0.227,fake_db,cat /etc/passwd,True,397
+DEC-00286,2026-04-10T12:46:00,192.168.3.245,ssh_honeypot,cat /etc/passwd,True,41
+DEC-00287,2026-04-10T12:47:00,192.168.3.164,fake_share,cat /etc/passwd,True,234
+DEC-00288,2026-04-10T12:48:00,192.168.5.2,fake_db,cat /etc/passwd,False,216
+DEC-00289,2026-04-10T12:49:00,192.168.5.130,fake_db,net user,False,197
+DEC-00290,2026-04-10T12:50:00,192.168.2.49,fake_db,cat /etc/passwd,False,575
+DEC-00291,2026-04-10T12:51:00,192.168.4.68,ssh_honeypot,ls,False,165
+DEC-00292,2026-04-10T12:52:00,192.168.2.203,ssh_honeypot,ls,True,437
+DEC-00293,2026-04-10T12:53:00,192.168.1.185,fake_db,sudo su,True,316
+DEC-00294,2026-04-10T12:54:00,192.168.4.103,fake_db,dir,True,6
+DEC-00295,2026-04-10T12:55:00,192.168.5.12,ssh_honeypot,net user,True,214
+DEC-00296,2026-04-10T12:56:00,192.168.5.235,fake_db,net user,True,210
+DEC-00297,2026-04-10T12:57:00,192.168.4.64,ssh_honeypot,sudo su,True,494
+DEC-00298,2026-04-10T12:58:00,192.168.5.3,fake_share,net user,False,522
+DEC-00299,2026-04-10T12:59:00,192.168.4.218,fake_db,ls,True,501
+DEC-00300,2026-04-10T13:00:00,192.168.0.78,fake_share,net user,True,251
+DEC-00301,2026-04-10T13:01:00,192.168.1.176,fake_db,dir,False,505
+DEC-00302,2026-04-10T13:02:00,192.168.1.114,fake_db,ls,False,65
+DEC-00303,2026-04-10T13:03:00,192.168.5.10,ssh_honeypot,ls,True,411
+DEC-00304,2026-04-10T13:04:00,192.168.0.243,ssh_honeypot,ls,True,447
+DEC-00305,2026-04-10T13:05:00,192.168.2.141,fake_db,sudo su,False,368
+DEC-00306,2026-04-10T13:06:00,192.168.5.145,fake_db,ls,True,87
+DEC-00307,2026-04-10T13:07:00,192.168.5.194,fake_share,ls,False,184
+DEC-00308,2026-04-10T13:08:00,192.168.4.74,fake_share,cat /etc/passwd,True,220
+DEC-00309,2026-04-10T13:09:00,192.168.1.102,ssh_honeypot,net user,True,198
+DEC-00310,2026-04-10T13:10:00,192.168.1.75,fake_share,dir,False,312
+DEC-00311,2026-04-10T13:11:00,192.168.1.181,fake_share,cat /etc/passwd,True,572
+DEC-00312,2026-04-10T13:12:00,192.168.4.231,fake_share,net user,True,330
+DEC-00313,2026-04-10T13:13:00,192.168.0.221,fake_db,ls,True,141
+DEC-00314,2026-04-10T13:14:00,192.168.3.146,fake_share,sudo su,True,339
+DEC-00315,2026-04-10T13:15:00,192.168.4.161,fake_share,dir,False,367
+DEC-00316,2026-04-10T13:16:00,192.168.2.185,fake_share,ls,True,560
+DEC-00317,2026-04-10T13:17:00,192.168.0.5,ssh_honeypot,sudo su,True,544
+DEC-00318,2026-04-10T13:18:00,192.168.2.189,fake_share,net user,False,90
+DEC-00319,2026-04-10T13:19:00,192.168.3.93,ssh_honeypot,net user,False,526
+DEC-00320,2026-04-10T13:20:00,192.168.3.172,fake_share,cat /etc/passwd,True,576
+DEC-00321,2026-04-10T13:21:00,192.168.4.66,fake_db,cat /etc/passwd,False,160
+DEC-00322,2026-04-10T13:22:00,192.168.0.13,fake_share,sudo su,False,174
+DEC-00323,2026-04-10T13:23:00,192.168.0.116,ssh_honeypot,dir,False,480
+DEC-00324,2026-04-10T13:24:00,192.168.4.149,fake_db,dir,True,3
+DEC-00325,2026-04-10T13:25:00,192.168.3.239,ssh_honeypot,sudo su,False,495
+DEC-00326,2026-04-10T13:26:00,192.168.0.148,ssh_honeypot,cat /etc/passwd,True,137
+DEC-00327,2026-04-10T13:27:00,192.168.3.203,fake_db,dir,False,22
+DEC-00328,2026-04-10T13:28:00,192.168.0.65,fake_db,cat /etc/passwd,False,82
+DEC-00329,2026-04-10T13:29:00,192.168.1.210,fake_db,sudo su,False,6
+DEC-00330,2026-04-10T13:30:00,192.168.4.160,ssh_honeypot,dir,False,321
+DEC-00331,2026-04-10T13:31:00,192.168.5.200,ssh_honeypot,sudo su,False,504
+DEC-00332,2026-04-10T13:32:00,192.168.4.250,ssh_honeypot,dir,True,250
+DEC-00333,2026-04-10T13:33:00,192.168.3.216,fake_share,dir,True,252
+DEC-00334,2026-04-10T13:34:00,192.168.2.138,fake_share,ls,False,236
+DEC-00335,2026-04-10T13:35:00,192.168.1.98,ssh_honeypot,cat /etc/passwd,False,516
+DEC-00336,2026-04-10T13:36:00,192.168.1.237,ssh_honeypot,ls,False,115
+DEC-00337,2026-04-10T13:37:00,192.168.3.175,ssh_honeypot,sudo su,False,126
+DEC-00338,2026-04-10T13:38:00,192.168.0.110,fake_db,dir,False,15
+DEC-00339,2026-04-10T13:39:00,192.168.2.173,ssh_honeypot,dir,True,178
+DEC-00340,2026-04-10T13:40:00,192.168.5.89,fake_share,sudo su,False,483
+DEC-00341,2026-04-10T13:41:00,192.168.5.244,fake_db,ls,True,377
+DEC-00342,2026-04-10T13:42:00,192.168.0.172,fake_share,ls,True,409
+DEC-00343,2026-04-10T13:43:00,192.168.3.191,fake_share,sudo su,False,504
+DEC-00344,2026-04-10T13:44:00,192.168.0.218,fake_db,sudo su,True,585
+DEC-00345,2026-04-10T13:45:00,192.168.1.174,fake_db,sudo su,True,332
+DEC-00346,2026-04-10T13:46:00,192.168.5.90,fake_share,net user,False,223
+DEC-00347,2026-04-10T13:47:00,192.168.5.191,fake_db,ls,False,419
+DEC-00348,2026-04-10T13:48:00,192.168.5.253,fake_db,sudo su,True,66
+DEC-00349,2026-04-10T13:49:00,192.168.3.30,fake_share,sudo su,False,462
+DEC-00350,2026-04-10T13:50:00,192.168.2.93,fake_db,net user,True,534
+DEC-00351,2026-04-10T13:51:00,192.168.2.12,fake_share,cat /etc/passwd,False,67
+DEC-00352,2026-04-10T13:52:00,192.168.2.42,ssh_honeypot,ls,True,560
+DEC-00353,2026-04-10T13:53:00,192.168.2.88,fake_share,sudo su,False,305
+DEC-00354,2026-04-10T13:54:00,192.168.3.44,fake_share,dir,True,1
+DEC-00355,2026-04-10T13:55:00,192.168.2.198,ssh_honeypot,dir,True,560
+DEC-00356,2026-04-10T13:56:00,192.168.5.179,fake_share,sudo su,True,420
+DEC-00357,2026-04-10T13:57:00,192.168.1.19,fake_share,ls,False,486
+DEC-00358,2026-04-10T13:58:00,192.168.1.230,fake_share,sudo su,False,223
+DEC-00359,2026-04-10T13:59:00,192.168.2.142,fake_db,cat /etc/passwd,True,108
+DEC-00360,2026-04-10T14:00:00,192.168.0.236,fake_db,net user,False,122
+DEC-00361,2026-04-10T14:01:00,192.168.2.144,fake_share,ls,False,380
+DEC-00362,2026-04-10T14:02:00,192.168.0.174,fake_share,ls,False,148
+DEC-00363,2026-04-10T14:03:00,192.168.0.204,fake_share,ls,False,50
+DEC-00364,2026-04-10T14:04:00,192.168.5.12,fake_db,net user,True,136
+DEC-00365,2026-04-10T14:05:00,192.168.1.252,fake_db,ls,False,427
+DEC-00366,2026-04-10T14:06:00,192.168.3.25,fake_share,ls,False,385
+DEC-00367,2026-04-10T14:07:00,192.168.4.194,fake_db,sudo su,False,504
+DEC-00368,2026-04-10T14:08:00,192.168.4.189,fake_share,sudo su,True,158
+DEC-00369,2026-04-10T14:09:00,192.168.0.169,fake_share,dir,True,104
+DEC-00370,2026-04-10T14:10:00,192.168.5.124,fake_db,sudo su,True,303
+DEC-00371,2026-04-10T14:11:00,192.168.5.55,fake_db,cat /etc/passwd,True,395
+DEC-00372,2026-04-10T14:12:00,192.168.2.95,fake_share,ls,False,84
+DEC-00373,2026-04-10T14:13:00,192.168.0.163,fake_share,sudo su,False,148
+DEC-00374,2026-04-10T14:14:00,192.168.4.63,ssh_honeypot,dir,False,39
+DEC-00375,2026-04-10T14:15:00,192.168.2.196,ssh_honeypot,dir,False,432
+DEC-00376,2026-04-10T14:16:00,192.168.3.41,fake_share,cat /etc/passwd,True,61
+DEC-00377,2026-04-10T14:17:00,192.168.0.221,fake_db,net user,False,339
+DEC-00378,2026-04-10T14:18:00,192.168.1.15,fake_db,cat /etc/passwd,False,183
+DEC-00379,2026-04-10T14:19:00,192.168.3.109,ssh_honeypot,sudo su,False,353
+DEC-00380,2026-04-10T14:20:00,192.168.4.189,fake_share,dir,True,67
+DEC-00381,2026-04-10T14:21:00,192.168.4.215,fake_share,dir,False,72
+DEC-00382,2026-04-10T14:22:00,192.168.5.198,fake_db,cat /etc/passwd,True,264
+DEC-00383,2026-04-10T14:23:00,192.168.4.40,fake_share,dir,True,107
+DEC-00384,2026-04-10T14:24:00,192.168.0.126,fake_share,ls,False,390
+DEC-00385,2026-04-10T14:25:00,192.168.1.180,fake_db,cat /etc/passwd,True,381
+DEC-00386,2026-04-10T14:26:00,192.168.0.193,fake_share,sudo su,False,453
+DEC-00387,2026-04-10T14:27:00,192.168.1.188,fake_db,net user,True,353
+DEC-00388,2026-04-10T14:28:00,192.168.4.18,fake_share,dir,False,34
+DEC-00389,2026-04-10T14:29:00,192.168.4.148,fake_db,dir,False,477
+DEC-00390,2026-04-10T14:30:00,192.168.4.195,fake_db,net user,False,548
+DEC-00391,2026-04-10T14:31:00,192.168.0.127,fake_share,cat /etc/passwd,True,348
+DEC-00392,2026-04-10T14:32:00,192.168.0.122,ssh_honeypot,ls,False,167
+DEC-00393,2026-04-10T14:33:00,192.168.2.55,fake_db,cat /etc/passwd,False,106
+DEC-00394,2026-04-10T14:34:00,192.168.1.157,fake_share,sudo su,False,70
+DEC-00395,2026-04-10T14:35:00,192.168.4.241,ssh_honeypot,dir,True,76
+DEC-00396,2026-04-10T14:36:00,192.168.3.131,ssh_honeypot,ls,False,487
+DEC-00397,2026-04-10T14:37:00,192.168.1.27,fake_db,sudo su,False,580
+DEC-00398,2026-04-10T14:38:00,192.168.4.106,fake_db,cat /etc/passwd,True,491
+DEC-00399,2026-04-10T14:39:00,192.168.1.206,ssh_honeypot,net user,False,236
+DEC-00400,2026-04-10T14:40:00,192.168.3.144,fake_db,dir,False,293
+DEC-00401,2026-04-10T14:41:00,192.168.2.217,fake_share,ls,True,141
+DEC-00402,2026-04-10T14:42:00,192.168.5.95,fake_db,sudo su,False,179
+DEC-00403,2026-04-10T14:43:00,192.168.0.216,ssh_honeypot,sudo su,False,371
+DEC-00404,2026-04-10T14:44:00,192.168.5.117,fake_share,dir,True,56
+DEC-00405,2026-04-10T14:45:00,192.168.2.140,ssh_honeypot,sudo su,False,155
+DEC-00406,2026-04-10T14:46:00,192.168.4.154,ssh_honeypot,ls,False,107
+DEC-00407,2026-04-10T14:47:00,192.168.1.132,fake_share,sudo su,False,356
+DEC-00408,2026-04-10T14:48:00,192.168.3.161,fake_share,sudo su,True,260
+DEC-00409,2026-04-10T14:49:00,192.168.3.211,fake_db,cat /etc/passwd,False,136
+DEC-00410,2026-04-10T14:50:00,192.168.3.83,ssh_honeypot,ls,False,94
+DEC-00411,2026-04-10T14:51:00,192.168.2.155,ssh_honeypot,cat /etc/passwd,False,581
+DEC-00412,2026-04-10T14:52:00,192.168.2.175,fake_db,cat /etc/passwd,True,286
+DEC-00413,2026-04-10T14:53:00,192.168.4.213,fake_db,net user,False,25
+DEC-00414,2026-04-10T14:54:00,192.168.2.4,ssh_honeypot,dir,False,251
+DEC-00415,2026-04-10T14:55:00,192.168.5.152,fake_db,sudo su,True,89
+DEC-00416,2026-04-10T14:56:00,192.168.2.72,fake_share,dir,False,20
+DEC-00417,2026-04-10T14:57:00,192.168.3.45,ssh_honeypot,cat /etc/passwd,True,89
+DEC-00418,2026-04-10T14:58:00,192.168.3.246,ssh_honeypot,net user,True,20
+DEC-00419,2026-04-10T14:59:00,192.168.1.81,ssh_honeypot,ls,True,15
+DEC-00420,2026-04-10T15:00:00,192.168.3.107,fake_share,cat /etc/passwd,True,182
+DEC-00421,2026-04-10T15:01:00,192.168.2.252,ssh_honeypot,cat /etc/passwd,False,29
+DEC-00422,2026-04-10T15:02:00,192.168.4.118,fake_share,sudo su,True,264
+DEC-00423,2026-04-10T15:03:00,192.168.2.57,fake_share,sudo su,False,536
+DEC-00424,2026-04-10T15:04:00,192.168.4.30,ssh_honeypot,net user,True,223
+DEC-00425,2026-04-10T15:05:00,192.168.4.156,ssh_honeypot,net user,False,4
+DEC-00426,2026-04-10T15:06:00,192.168.4.20,fake_db,ls,False,365
+DEC-00427,2026-04-10T15:07:00,192.168.5.254,ssh_honeypot,net user,True,468
+DEC-00428,2026-04-10T15:08:00,192.168.1.116,fake_db,ls,False,405
+DEC-00429,2026-04-10T15:09:00,192.168.0.206,fake_share,cat /etc/passwd,True,181
+DEC-00430,2026-04-10T15:10:00,192.168.3.152,fake_db,net user,False,268
+DEC-00431,2026-04-10T15:11:00,192.168.5.77,fake_db,sudo su,False,538
+DEC-00432,2026-04-10T15:12:00,192.168.0.191,fake_db,ls,True,107
+DEC-00433,2026-04-10T15:13:00,192.168.3.157,fake_share,dir,True,462
+DEC-00434,2026-04-10T15:14:00,192.168.3.109,fake_share,ls,False,297
+DEC-00435,2026-04-10T15:15:00,192.168.2.95,fake_share,ls,True,400
+DEC-00436,2026-04-10T15:16:00,192.168.5.82,fake_db,sudo su,True,290
+DEC-00437,2026-04-10T15:17:00,192.168.3.8,fake_db,ls,True,388
+DEC-00438,2026-04-10T15:18:00,192.168.5.27,ssh_honeypot,cat /etc/passwd,False,268
+DEC-00439,2026-04-10T15:19:00,192.168.3.230,fake_db,dir,True,518
+DEC-00440,2026-04-10T15:20:00,192.168.3.196,fake_db,dir,True,378
+DEC-00441,2026-04-10T15:21:00,192.168.1.20,fake_share,net user,False,532
+DEC-00442,2026-04-10T15:22:00,192.168.3.182,ssh_honeypot,net user,True,64
+DEC-00443,2026-04-10T15:23:00,192.168.1.183,ssh_honeypot,ls,False,498
+DEC-00444,2026-04-10T15:24:00,192.168.2.124,fake_share,ls,True,392
+DEC-00445,2026-04-10T15:25:00,192.168.4.215,fake_share,cat /etc/passwd,True,299
+DEC-00446,2026-04-10T15:26:00,192.168.0.29,fake_db,sudo su,False,7
+DEC-00447,2026-04-10T15:27:00,192.168.4.243,fake_share,dir,False,428
+DEC-00448,2026-04-10T15:28:00,192.168.3.210,fake_share,sudo su,False,204
+DEC-00449,2026-04-10T15:29:00,192.168.5.134,fake_share,net user,True,339
+DEC-00450,2026-04-10T15:30:00,192.168.2.198,fake_share,dir,False,172
+DEC-00451,2026-04-10T15:31:00,192.168.5.192,fake_db,net user,False,404
+DEC-00452,2026-04-10T15:32:00,192.168.2.85,fake_share,ls,False,6
+DEC-00453,2026-04-10T15:33:00,192.168.4.89,fake_db,net user,True,408
+DEC-00454,2026-04-10T15:34:00,192.168.0.35,ssh_honeypot,sudo su,True,477
+DEC-00455,2026-04-10T15:35:00,192.168.0.114,fake_db,net user,True,246
+DEC-00456,2026-04-10T15:36:00,192.168.0.110,ssh_honeypot,cat /etc/passwd,True,396
+DEC-00457,2026-04-10T15:37:00,192.168.0.141,fake_share,cat /etc/passwd,True,153
+DEC-00458,2026-04-10T15:38:00,192.168.4.149,fake_db,dir,False,437
+DEC-00459,2026-04-10T15:39:00,192.168.1.241,fake_share,sudo su,False,16
+DEC-00460,2026-04-10T15:40:00,192.168.4.48,ssh_honeypot,cat /etc/passwd,True,428
+DEC-00461,2026-04-10T15:41:00,192.168.3.211,fake_share,net user,True,597
+DEC-00462,2026-04-10T15:42:00,192.168.0.127,fake_share,sudo su,False,476
+DEC-00463,2026-04-10T15:43:00,192.168.4.209,fake_share,cat /etc/passwd,False,341
+DEC-00464,2026-04-10T15:44:00,192.168.5.105,fake_share,cat /etc/passwd,False,274
+DEC-00465,2026-04-10T15:45:00,192.168.2.167,ssh_honeypot,cat /etc/passwd,False,313
+DEC-00466,2026-04-10T15:46:00,192.168.2.62,fake_share,sudo su,False,268
+DEC-00467,2026-04-10T15:47:00,192.168.2.160,ssh_honeypot,cat /etc/passwd,False,325
+DEC-00468,2026-04-10T15:48:00,192.168.1.126,fake_share,cat /etc/passwd,False,502
+DEC-00469,2026-04-10T15:49:00,192.168.1.127,ssh_honeypot,cat /etc/passwd,True,271
+DEC-00470,2026-04-10T15:50:00,192.168.2.31,ssh_honeypot,net user,True,398
+DEC-00471,2026-04-10T15:51:00,192.168.4.254,fake_db,net user,True,283
+DEC-00472,2026-04-10T15:52:00,192.168.0.133,fake_db,ls,True,196
+DEC-00473,2026-04-10T15:53:00,192.168.4.225,fake_share,net user,False,344
+DEC-00474,2026-04-10T15:54:00,192.168.3.144,fake_db,net user,False,379
+DEC-00475,2026-04-10T15:55:00,192.168.3.86,fake_db,dir,True,437
+DEC-00476,2026-04-10T15:56:00,192.168.1.247,fake_db,net user,False,555
+DEC-00477,2026-04-10T15:57:00,192.168.4.249,fake_db,dir,True,500
+DEC-00478,2026-04-10T15:58:00,192.168.5.232,fake_share,cat /etc/passwd,True,318
+DEC-00479,2026-04-10T15:59:00,192.168.2.125,fake_db,ls,True,504
+DEC-00480,2026-04-10T16:00:00,192.168.5.27,ssh_honeypot,net user,True,470
+DEC-00481,2026-04-10T16:01:00,192.168.5.40,fake_share,ls,True,272
+DEC-00482,2026-04-10T16:02:00,192.168.0.172,fake_share,cat /etc/passwd,False,573
+DEC-00483,2026-04-10T16:03:00,192.168.4.203,fake_share,dir,False,118
+DEC-00484,2026-04-10T16:04:00,192.168.4.157,ssh_honeypot,cat /etc/passwd,True,553
+DEC-00485,2026-04-10T16:05:00,192.168.1.50,fake_share,net user,False,158
+DEC-00486,2026-04-10T16:06:00,192.168.5.55,ssh_honeypot,cat /etc/passwd,False,415
+DEC-00487,2026-04-10T16:07:00,192.168.1.117,ssh_honeypot,sudo su,False,423
+DEC-00488,2026-04-10T16:08:00,192.168.3.198,fake_share,net user,True,27
+DEC-00489,2026-04-10T16:09:00,192.168.5.198,fake_share,sudo su,True,273
+DEC-00490,2026-04-10T16:10:00,192.168.2.129,fake_share,ls,True,388
+DEC-00491,2026-04-10T16:11:00,192.168.3.149,ssh_honeypot,net user,True,586
+DEC-00492,2026-04-10T16:12:00,192.168.4.62,fake_share,ls,True,3
+DEC-00493,2026-04-10T16:13:00,192.168.1.111,fake_db,net user,True,326
+DEC-00494,2026-04-10T16:14:00,192.168.1.226,ssh_honeypot,cat /etc/passwd,False,534
+DEC-00495,2026-04-10T16:15:00,192.168.2.66,ssh_honeypot,cat /etc/passwd,False,53
+DEC-00496,2026-04-10T16:16:00,192.168.0.28,fake_db,dir,True,523
+DEC-00497,2026-04-10T16:17:00,192.168.2.154,fake_share,net user,False,229
+DEC-00498,2026-04-10T16:18:00,192.168.5.26,fake_db,ls,True,544
+DEC-00499,2026-04-10T16:19:00,192.168.3.211,ssh_honeypot,dir,False,366

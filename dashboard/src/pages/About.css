@@ -1,0 +1,83 @@
+.about {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.about h1 {
+  color: #00d4aa;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.about h2 {
+  color: #ffffff;
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+.architecture-section {
+  margin-bottom: 50px;
+}
+
+.architecture-flow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.flow-step {
+  background-color: #2d2d2d;
+  border: 1px solid #404040;
+  border-radius: 8px;
+  padding: 20px;
+  text-align: center;
+  min-width: 150px;
+}
+
+.step-icon {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.step-title {
+  color: #00d4aa;
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.step-description {
+  color: #cccccc;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.flow-arrow {
+  color: #00d4aa;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.disclaimer-section {
+  background-color: #2d2d2d;
+  border: 1px solid #404040;
+  border-radius: 8px;
+  padding: 30px;
+}
+
+.disclaimer-section p {
+  color: #ffffff;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.disclaimer-section ul {
+  color: #cccccc;
+  padding-left: 20px;
+}
+
+.disclaimer-section li {
+  margin-bottom: 10px;
+}
